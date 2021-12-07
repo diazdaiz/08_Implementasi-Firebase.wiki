@@ -147,7 +147,7 @@ Kita memilih solusi pertama, yaitu membuat class UserProgressData.cs, dengan diu
 ![](https://github.com/diazdaiz/08_Implementasi-Firebase/blob/main/class%20diagram.png)
 ### 4.2	 Activity Diagram
  ![](https://github.com/diazdaiz/08_Implementasi-Firebase/blob/main/load%20system%20workflow.png)
- 
+ ![](https://github.com/diazdaiz/08_Implementasi-Firebase/blob/main/incremental%20game%20worlkflow.png)
 
 
 
